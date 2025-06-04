@@ -2,21 +2,7 @@
 
 FlossPay isn’t just code—it’s a kernel-inspired, enterprise-grade payments stack, built for total transparency, auditability, and contributor empowerment.
 
----
-
-## 🚀 Quick Links
-
-- [Vision & Philosophy](./Vision-&-Philosophy)
-- [Architecture Deep Dive](./Architecture-Deep-Dive)
-- [API Reference & Usage](./API-Reference-&-Usage)
-- [Deployment & Operations](./Deployment-&-Operations)
-- [Security, Audit & Compliance](./Security-Audit-&-Compliance)
-- [Contributor Guide](./Contributor-Guide)
-- [Governance & Maintainers](./Governance-&-Maintainers)
-- [Roadmap & RFCs](./Roadmap-&-RFCs)
-- [FAQ & Troubleshooting](./FAQ-&-Troubleshooting)
-
----
+-----
 
 ## What makes FlossPay different?
 
