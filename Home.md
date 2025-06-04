@@ -3,10 +3,22 @@
 **FlossPay isn’t just code—it’s a kernel-inspired, enterprise-grade payments aggregator infrastructure.  
 Built for total transparency, auditability, and contributor empowerment.**
 
+ ## **🚦 Project Roadmap & Maturity**
+>
+> FlossPay is being built *in public*, phase by phase, following a [rigorous roadmap](./Roadmap).
+>
+> - **Current status:** Foundation (UPI rail, core infra, audit, modularity)
+> - **Upcoming:** More payment rails, full test/ops/CI/CD, SRE/observability, and cloud-grade production features.
+>
+> **Want details on what’s shipped and what’s planned?**
+> 👉 [See the full Roadmap & Phases](./Roadmap)
+>
+> *Note: All advanced features are transparently roadmapped, not hidden or exaggerated. Community feedback and PRs always welcome!*
+
+### What makes FlossPay different? 
 > FlossPay gives indie merchants and MSMEs the core of a $ 30,000+ enterprise payments backend—completely free, open, and auditable.
 > Avoid SaaS lock-in, build custom rails, pass audits, and launch with confidence.
 > UPI today, cards/wallets/crypto tomorrow—on your terms, not your vendor’s.
-> ### What makes FlossPay different?
 ---
 
 ## 🚀 Why FlossPay?  
