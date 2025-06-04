@@ -1,6 +1,7 @@
 # 🏦 FlossPay Wiki
 
 * [🏠 Home](./Home)
+* [🛣️ Roadmap Of Upcoming Phases ](./Roadmap)
 * [📡 API Reference & Usage](./API-Reference-&-Usage)
 * [🏗️ Architecture Deep Dive](./Architecture-Deep-Dive)
 * [🚀 Deployment & Operations](./Deployment-&-Operations)
