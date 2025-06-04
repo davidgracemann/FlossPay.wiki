@@ -3,11 +3,18 @@
 **FlossPay isn’t just code—it’s a kernel-inspired, enterprise-grade payments aggregator infrastructure.  
 Built for total transparency, auditability, and contributor empowerment.**
 
+> FlossPay gives indie merchants and MSMEs the core of a $ 30,000+ enterprise payments backend—completely free, open, and auditable.
+> Avoid SaaS lock-in, build custom rails, pass audits, and launch with confidence.
+> UPI today, cards/wallets/crypto tomorrow—on your terms, not your vendor’s.
+> ### What makes FlossPay different?
 ---
 
 ## 🚀 Why FlossPay?  
 **One modular stack, all rails—no vendor lock-in.**
 
+FlossPay gives indie merchants and MSMEs the core of a $30,000+ enterprise payments backend—completely free, open, and auditable.
+Avoid SaaS lock-in, build custom rails, pass audits, and launch with confidence.
+UPI today, cards/wallets/crypto tomorrow—on your terms, not your vendor’s.
 ### What makes FlossPay different?
 
 - **Bank-grade resilience:** Async-first, immutable ledger, fully auditable, Linux-inspired governance
