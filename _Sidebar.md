@@ -1,15 +1,15 @@
 # 🏦 FlossPay Wiki
 
-[🏠 Home](./Home)
-[📡 API Reference & Usage](./API-Reference-&-Usage)
-[🏗️ Architecture Deep Dive](./Architecture-Deep-Dive)
-[🚀 Deployment & Operations](./Deployment-&-Operations)
-[🔒 Security Audit & Compliance](./Security-Audit-&-Compliance)
-[🤝 Contributor Guide](./Contributor-Guide)
-[🏛️ Governance & Maintainers](./Governance-&-Maintainers)
-[🛣️ Roadmap & RFCs](./Roadmap-&-RFCs)
-[🌍 Vision & Philosophy](./Vision-&-Philosophy)
-[❓ FAQ & Troubleshooting](./FAQ-&-Troubleshooting)
+* [🏠 Home](./Home)
+* [📡 API Reference & Usage](./API-Reference-&-Usage)
+* [🏗️ Architecture Deep Dive](./Architecture-Deep-Dive)
+* [🚀 Deployment & Operations](./Deployment-&-Operations)
+* [🔒 Security Audit & Compliance](./Security-Audit-&-Compliance)
+* [🤝 Contributor Guide](./Contributor-Guide)
+* [🏛️ Governance & Maintainers](./Governance-&-Maintainers)
+* [🛣️ Roadmap & RFCs](./Roadmap-&-RFCs)
+* [🌍 Vision & Philosophy](./Vision-&-Philosophy)
+* [❓ FAQ & Troubleshooting](./FAQ-&-Troubleshooting)
 
 ---
 
